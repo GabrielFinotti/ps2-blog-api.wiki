@@ -230,7 +230,7 @@ import userModels from "../../models/userModels";
 - **`mongoose`** é uma biblioteca do Node.js para modelagem de objetos MongoDB.
 - **`userModel`** é um modelo de dados definido para interagir com o banco de dados, representando um modelo de usuário.
 
-## Definição da função `**getUserData**`:
+## Definição da função `getUserData`:
 
 ```tsx
 export const getUserData = async (req: Request, res: Response) => {
